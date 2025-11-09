@@ -1,0 +1,13 @@
+[project]
+name = "spotlight-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.0.5",
+    "langchain-anthropic>=1.0.2",
+    "mcp-use[playwright]>=1.4.0",
+    "playwright>=1.55.0",
+    "python-dotenv>=1.2.1",
+]
